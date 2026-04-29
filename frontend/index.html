@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Creative Platform - Videography & Fashion Design Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-film"></i>
+                <span>AI Creative Platform</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#workflow">Workflow</a></li>
+                <li><a href="#platform" class="btn-primary-nav">Try Platform</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge">AI-Powered Pre-Production</div>
+                <h1>Transform Your Creative Vision with <span class="gradient-text">AI Intelligence</span></h1>
+                <p class="hero-description">
+                    Professional creative assistant for videographers and fashion designers. 
+                    Analyze scripts, generate shot lists, extract color palettes, and get intelligent 
+                    lighting and styling recommendations.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#platform" class="btn-primary">Start Your Project <i class="fas fa-arrow-right"></i></a>
+                    <a href="#features" class="btn-secondary"><i class="fas fa-play-circle"></i> See How It Works</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>10x</h3>
+                        <p>Faster Planning</p>
+                    </div>
+                    <div class="stat">
+                        <h3>AI-Powered</h3>
+                        <p>Analysis</p>
+                    </div>
+                    <div class="stat">
+                        <h3>Professional</h3>
+                        <p>Output</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="dashboard-preview">
+                    <div class="preview-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="preview-content">
+                        <div class="code-line"><span class="tag">Analyzing</span> script.txt...</div>
+                        <div class="code-line"><span class="success">✓</span> 15 scenes detected</div>
+                        <div class="code-line"><span class="success">✓</span> Mood: Dramatic</div>
+                        <div class="code-line"><span class="success">✓</span> 45 shots generated</div>
+                        <div class="code-line"><span class="tag">Extracting</span> color palette...</div>
+                        <div class="palette-mini">
+                            <div class="color" style="background: #FF6B6B"></div>
+                            <div class="color" style="background: #4ECDC4"></div>
+                            <div class="color" style="background: #45B7D1"></div>
+                            <div class="color" style="background: #FFA07A"></div>
+                            <div class="color" style="background: #98D8C8"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Intelligent Creative Features</h2>
+                <p>Everything you need for professional pre-production planning</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>Script Analysis (NLP)</h3>
+                    <p>Upload your script and our AI extracts scenes, characters, locations, mood, and time of day using natural language processing.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Scene detection</li>
+                        <li><i class="fas fa-check"></i> Character extraction</li>
+                        <li><i class="fas fa-check"></i> Mood analysis</li>
+                        <li><i class="fas fa-check"></i> Location identification</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card featured">
+                    <div class="feature-badge">Most Popular</div>
+                    <div class="feature-icon">
+                        <i class="fas fa-list-ol"></i>
+                    </div>
+                    <h3>Shot List Generation</h3>
+                    <p>Automatically generate professional shot lists with camera angles, movements, and timing based on your script.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Establishing shots</li>
+                        <li><i class="fas fa-check"></i> Medium & close-ups</li>
+                        <li><i class="fas fa-check"></i> Camera movements</li>
+                        <li><i class="fas fa-check"></i> Shot duration</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Lighting Suggestions</h3>
+                    <p>Get intelligent lighting setups based on scene mood, time of day, and desired aesthetic.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> 3-Point lighting</li>
+                        <li><i class="fas fa-check"></i> Rembrandt setup</li>
+                        <li><i class="fas fa-check"></i> Low/High-key</li>
+                        <li><i class="fas fa-check"></i> Equipment list</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Color Palette Extraction</h3>
+                    <p>Upload reference images and extract dominant color palettes for consistent styling across your project.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Computer vision</li>
+                        <li><i class="fas fa-check"></i> Hex color codes</li>
+                        <li><i class="fas fa-check"></i> Palette harmonies</li>
+                        <li><i class="fas fa-check"></i> Export options</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shirt"></i>
+                    </div>
+                    <h3>Styling Recommendations</h3>
+                    <p>Fashion-focused AI suggests outfits, fabrics, and accessories based on your project theme and mood.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Outfit suggestions</li>
+                        <li><i class="fas fa-check"></i> Fabric recommendations</li>
+                        <li><i class="fas fa-check"></i> Accessory ideas</li>
+                        <li><i class="fas fa-check"></i> Mood-based styling</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-images"></i>
+                    </div>
+                    <h3>Mood Board Creation</h3>
+                    <p>Compile references, color palettes, and visual inspiration into professional mood boards.</p>
+                    <ul class="feature-list">
+                        <li><i class="fas fa-check"></i> Visual references</li>
+                        <li><i class="fas fa-check"></i> Theme consistency</li>
+                        <li><i class="fas fa-check"></i> Export as PDF</li>
+                        <li><i class="fas fa-check"></i> Share with team</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workflow Section -->
+    <section id="workflow" class="workflow">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>Simple 4-step process to transform your creative vision</p>
+            </div>
+            
+            <div class="workflow-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Upload Your Materials</h3>
+                        <p>Upload your script (PDF/TXT), reference images, and themes. Our platform accepts multiple file formats.</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>AI Analysis</h3>
+                        <p>NLP algorithms analyze your script while computer vision extracts color palettes and identifies visual themes.</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Generate Resources</h3>
+                        <p>Receive professional shot lists, lighting setups, color palettes, and styling recommendations instantly.</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Export & Share</h3>
+                        <p>Download your complete pre-production package as JSON/PDF and share with your team.</p>
+                    </div>
+                    <div class="step-icon">
+                        <i class="fas fa-download"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Section (Main Tool) -->
+    <section id="platform" class="platform">
+        <div class="container">
+            <div class="section-header">
+                <h2>Create Your Project</h2>
+                <p>Start generating your professional pre-production materials</p>
+            </div>
+
+            <div class="platform-container">
+                <!-- Left Panel: Inputs -->
+                <div class="input-panel">
+                    <div class="panel-header">
+                        <h3><i class="fas fa-upload"></i> Project Setup</h3>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="projectType">Project Type</label>
+                        <select id="projectType" class="form-control">
+                            <option value="video">Video Production</option>
+                            <option value="fashion">Fashion Photography</option>
+                            <option value="commercial">Commercial Shoot</option>
+                            <option value="music-video">Music Video</option>
+                            <option value="documentary">Documentary</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="theme">Theme / Style</label>
+                        <input type="text" id="theme" class="form-control" placeholder="e.g., Dramatic, Romantic, Modern">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="scriptText">Script / Concept (Optional)</label>
+                        <textarea id="scriptText" class="form-control" rows="6" placeholder="Paste your script here or describe your concept...
+
+Example:
+INT. STUDIO - MORNING
+A fashion model walks gracefully through a minimalist studio. Soft natural light filters through large windows, creating dramatic shadows on the white backdrop..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label><i class="fas fa-image"></i> Upload Reference Images</label>
+                        <div class="file-upload-area" id="fileUploadArea">
+                            <input type="file" id="fileInput" multiple accept="image/*,.pdf,.txt" hidden>
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <p>Click or drag files here</p>
+                            <span class="file-types">Images, PDF, TXT</span>
+                        </div>
+                        <div id="fileList" class="file-list"></div>
+                    </div>
+
+                    <button id="generateBtn" class="btn-generate" type="button">
+                        <i class="fas fa-magic"></i> Generate Pre-Production Package
+                    </button>
+                </div>
+
+                <!-- Right Panel: Results -->
+                <div class="results-panel">
+                    <div class="panel-header">
+                        <h3><i class="fas fa-chart-line"></i> AI Analysis Results</h3>
+                    </div>
+
+                    <div id="loadingState" class="loading-state" style="display: none;">
+                        <div class="spinner"></div>
+                        <p>Analyzing your project...</p>
+                        <div class="progress-steps">
+                            <div class="progress-step active">Parsing script</div>
+                            <div class="progress-step">Extracting colors</div>
+                            <div class="progress-step">Generating shots</div>
+                            <div class="progress-step">Creating package</div>
+                        </div>
+                    </div>
+
+                    <div id="results" class="results-content">
+                        <div class="empty-state">
+                            <i class="fas fa-film"></i>
+                            <p>Your AI-generated results will appear here</p>
+                            <small>Fill in the details and click generate</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SDG Section -->
+    <section class="sdg-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Supporting UN Sustainable Development Goals</h2>
+            </div>
+            <div class="sdg-cards">
+                <div class="sdg-card">
+                    <div class="sdg-icon">
+                        <img src="https://www.globalgoals.org/images/goal-08.svg" alt="SDG 8" style="width: 80px;">
+                    </div>
+                    <h3>SDG 8: Decent Work</h3>
+                    <p>Empowering creative professionals with AI tools to improve productivity and create sustainable careers in videography and fashion design.</p>
+                </div>
+                <div class="sdg-card">
+                    <div class="sdg-icon">
+                        <img src="https://www.globalgoals.org/images/goal-09.svg" alt="SDG 9" style="width: 80px;">
+                    </div>
+                    <h3>SDG 9: Innovation</h3>
+                    <p>Leveraging AI, computer vision, and NLP to foster innovation in the creative industry and build resilient infrastructure for digital content creation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4><i class="fas fa-film"></i> AI Creative Platform</h4>
+                    <p>Empowering videographers and fashion designers with intelligent pre-production tools.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Features</h4>
+                    <ul>
+                        <li><a href="#features">Script Analysis</a></li>
+                        <li><a href="#features">Shot List Generator</a></li>
+                        <li><a href="#features">Color Extraction</a></li>
+                        <li><a href="#features">Styling AI</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Technology</h4>
+                    <ul>
+                        <li>Natural Language Processing</li>
+                        <li>Computer Vision</li>
+                        <li>Cloud Storage</li>
+                        <li>Scalable Backend</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Project Info</h4>
+                    <p><strong>Supervisor:</strong> Dr. Pramod Vishwakarma</p>
+                    <p>Chandigarh University</p>
+                    <p>Department of CSE – Apex</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AI Creative Platform. Built with AI for Creators.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./app.js"></script>
+</body>
+</html>
